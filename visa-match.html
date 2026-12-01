@@ -100,6 +100,15 @@
     .vm-email-row input:focus { outline: none; border-color: var(--terra); }
 
     .vm-disclaimer { font-size: 12px; color: var(--gray-400); line-height: 1.6; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--gray-200); }
+
+    .vm-gate { display: none; }
+    .vm-gate.active { display: block; }
+    .vm-gate__heading { font-family: var(--font-serif); font-size: clamp(22px,3vw,30px); font-weight: 500; letter-spacing: -0.015em; margin-bottom: 8px; }
+    .vm-gate__sub { font-size: 15px; color: var(--gray-600); line-height: 1.65; margin-bottom: 28px; }
+    .vm-gate__fields { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px; }
+    .vm-gate__fields input { width: 100%; padding: 12px 14px; border: 1px solid var(--gray-200); border-radius: 2px; font-size: 15px; font-family: var(--font-sans); }
+    .vm-gate__fields input:focus { outline: none; border-color: var(--terra); }
+    .vm-gate__skip { font-size: 13px; color: var(--gray-400); text-decoration: underline; cursor: pointer; margin-top: 12px; display: inline-block; }
   </style>
 </head>
 <body class="page-offset">
@@ -107,13 +116,9 @@
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="index.html" class="nav__logo">Xtra<span>Spain</span></a>
-      <ul class="nav__links">
+            <ul class="nav__links">
         <li><a href="visa-match.html">Visa Match</a></li>
-        <li><a href="requirements/index.html">Requirements</a></li>
-        <li><a href="shop.html">Shop</a></li>
-        <li><a href="done-for-you.html">Done for You</a></li>
-            <li><a href="assistant-plans.html">Assistant plans</a></li>
-        <li><a href="club.html">Club</a></li>
+        <li><a href="shop.html">Visa Kits</a></li>
         <li><a href="assistant-plans.html">Assistant</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="about.html">About</a></li>
@@ -311,6 +316,22 @@
           </div>
         </div>
 
+        <!-- Step 6: Email gate -->
+        <div class="vm-gate" id="vm-gate">
+          <div class="vm-gate__heading">Your visa result is ready.</div>
+          <p class="vm-gate__sub">Enter your email to see your result and receive a copy in your inbox. We'll also send you the free Spain Relocation Guide.</p>
+          <!-- TODO: Connect to Kit form once form ID and API key are available -->
+          <!-- Kit tag: visa-match, custom field: visa_type -->
+          <!-- Kit form ID: TODO-KIT-VISA-FORM-ID | Kit API key: TODO-KIT-API-KEY -->
+          <div class="vm-gate__fields">
+            <input type="text" id="vm-gate-name" placeholder="First name" aria-label="First name" />
+            <input type="email" id="vm-gate-email" placeholder="Email address" aria-label="Email address" />
+          </div>
+          <button class="btn btn--terra" onclick="VM.submitGate()" style="width:100%;">See my results →</button>
+          <span class="vm-gate__skip" onclick="VM.skipGate()">Skip and see results without email</span>
+          <p id="vm-gate-error" style="display:none; font-size:13px; color:#b44; margin-top:10px;">Please enter a valid email address.</p>
+        </div>
+
         <!-- Result -->
         <div class="vm-result" id="vm-result">
 
@@ -355,7 +376,7 @@
           </div>
 
           <div class="vm-disclaimer">
-            <strong>General information only, not legal advice.</strong> Immigration requirements change. Always verify current requirements directly with your consulate before submitting an application. Requirements last reviewed on <span id="vm-last-reviewed"></span> by Alisa Zinko, Licensed Immigration Professional.
+            <strong>General information only, not legal advice.</strong> Immigration requirements change. Always verify current requirements directly with your consulate before submitting an application. Requirements last reviewed on <span id="vm-last-reviewed"></span> by Alisa Zinko, Certified Immigration Specialist.
           </div>
 
           <div style="margin-top:24px; text-align:center;">
@@ -372,22 +393,20 @@
       <div class="footer__grid">
         <div class="footer__brand">
           <span class="nav__logo">Xtra<span>Spain</span></span>
-          <p style="margin-top:14px; font-size:13px;">Licensed Immigration Professional · In Spain since 2001 · Advising expats since 2008.</p>
+          <p style="margin-top:14px; font-size:13px;">Certified Immigration Specialist · In Spain since 2001 · Advising expats since 2008.</p>
         </div>
-        <div class="footer__col">
+                <div class="footer__col">
           <h4>Tools</h4>
           <ul>
             <li><a href="visa-match.html">Visa Match</a></li>
-            <li><a href="requirements/index.html">Requirements</a></li>
-            <li><a href="shop.html">Shop</a></li>
+            <li><a href="shop.html">Visa Kits</a></li>
+            <li><a href="assistant-plans.html">Assistant</a></li>
             <li><a href="done-for-you.html">Done for You</a></li>
-            <li><a href="assistant-plans.html">Assistant plans</a></li>
           </ul>
         </div>
-        <div class="footer__col">
+                <div class="footer__col">
           <h4>More</h4>
           <ul>
-            <li><a href="club.html">Spain Move Club</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="recommended-lawyer.html">Recommended Lawyer</a></li>
@@ -584,6 +603,15 @@
         var apptVal = document.getElementById('vm-appt-date').value;
         state.apptDate = apptVal ? new Date(apptVal) : null;
 
+        // Show email gate before result
+        document.getElementById('vm-step-5').classList.remove('active');
+        document.getElementById('vm-gate').classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      },
+
+      showResult: function() {
+
         var req = state.req;
         var visaSlug = getVisaSlug();
         var visa = req ? req.visas[visaSlug] : null;
@@ -675,13 +703,35 @@
         if (req) document.getElementById('vm-last-reviewed').textContent = req.lastReviewed;
 
         // Show result
-        document.getElementById('vm-step-5').classList.remove('active');
+        document.getElementById('vm-gate').classList.remove('active');
         document.querySelector('.vm-progress').style.display = 'none';
         document.getElementById('vm-result').classList.add('active');
         window.scrollTo({ top: 0, behavior: 'smooth' });
 
         // Analytics event (placeholder)
         if (window.xsTrack) window.xsTrack('visa_match_complete', { visa: visaSlug, meetsThreshold: meetsThreshold });
+      },
+
+      submitGate: function() {
+        var email = document.getElementById('vm-gate-email').value.trim();
+        if (!email || !email.includes('@')) {
+          document.getElementById('vm-gate-error').style.display = 'block';
+          return;
+        }
+        document.getElementById('vm-gate-error').style.display = 'none';
+        var firstName = document.getElementById('vm-gate-name').value.trim();
+        var visaSlug = getVisaSlug();
+        // TODO: Subscribe to Kit with tag 'visa-match' and field visa_type
+        // POST https://api.kit.com/v4/subscribers
+        // Headers: X-Kit-Api-Key: TODO-KIT-API-KEY
+        // Body: { email_address: email, first_name: firstName, tags: ['visa-match'], custom_fields: { visa_type: visaSlug } }
+        if (window.xsTrack) window.xsTrack('email_gate_submit', { source: 'visa_match', visa: visaSlug });
+        VM.showResult();
+      },
+
+      skipGate: function() {
+        document.getElementById('vm-gate').classList.remove('active');
+        VM.showResult();
       },
 
       submitEmail: function() {
@@ -698,6 +748,7 @@
         state = { nationality: null, region: null, incomeType: null, incomeAmount: null, incomeCurrency: 'EUR', dependants: 0, apptDate: null, req: state.req };
         document.querySelectorAll('.vm-step').forEach(function(s) { s.classList.remove('active'); });
         document.getElementById('vm-step-1').classList.add('active');
+        document.getElementById('vm-gate').classList.remove('active');
         document.getElementById('vm-result').classList.remove('active');
         document.querySelector('.vm-progress').style.display = 'flex';
         updateProgress(1);

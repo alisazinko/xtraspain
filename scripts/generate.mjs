@@ -49,10 +49,8 @@ function nav(depth = 0) {
       <a href="${p}index.html" class="nav__logo">Xtra<span>Spain</span></a>
       <ul class="nav__links">
         <li><a href="${p}visa-match.html">Visa Match</a></li>
-        <li><a href="${p}requirements/index.html">Requirements</a></li>
-        <li><a href="${p}shop.html">Shop</a></li>
-        <li><a href="${p}done-for-you.html">Done for You</a></li>
-        <li><a href="${p}club.html">Club</a></li>
+        <li><a href="${p}shop.html">Visa Kits</a></li>
+        <li><a href="${p}assistant-plans.html">Assistant</a></li>
         <li><a href="${p}blog.html">Blog</a></li>
         <li><a href="${p}about.html">About</a></li>
         <li><a href="${p}visa-match.html" class="nav__cta">Check your visa</a></li>
@@ -71,21 +69,20 @@ function footer(depth = 0) {
       <div class="footer__grid">
         <div class="footer__brand">
           <span class="nav__logo">Xtra<span>Spain</span></span>
-          <p style="margin-top:14px; font-size:13px;">Licensed Immigration Professional · In Spain since 2001 · Advising expats since 2008.</p>
+          <p style="margin-top:14px; font-size:13px;">Certified Immigration Specialist · In Spain since 2001 · Advising expats since 2008.</p>
         </div>
         <div class="footer__col">
           <h4>Tools</h4>
           <ul>
             <li><a href="${p}visa-match.html">Visa Match</a></li>
-            <li><a href="${p}requirements/index.html">Requirements</a></li>
-            <li><a href="${p}shop.html">Shop</a></li>
+            <li><a href="${p}shop.html">Visa Kits</a></li>
+            <li><a href="${p}assistant-plans.html">Assistant</a></li>
             <li><a href="${p}done-for-you.html">Done for You</a></li>
           </ul>
         </div>
         <div class="footer__col">
           <h4>More</h4>
           <ul>
-            <li><a href="${p}club.html">Spain Move Club</a></li>
             <li><a href="${p}blog.html">Blog</a></li>
             <li><a href="${p}about.html">About</a></li>
             <li><a href="${p}recommended-lawyer.html">Recommended Lawyer</a></li>
@@ -556,9 +553,9 @@ ${head({ title: `Moving to ${city.name}: First Steps After Arrival | XtraSpain`,
         </div>
         <div class="article-sidebar">
           <div class="sidebar-cta sidebar-cta--terra">
-            <div class="sidebar-cta__label">Spain Move Club</div>
-            <div class="sidebar-cta__body">Get answers to your specific questions within 48 hours. No calls needed.</div>
-            <a href="../club.html" class="btn btn--terra" style="display:block;text-align:center;margin-top:16px;">Join the Club →</a>
+            <div class="sidebar-cta__label">Bilingual Assistant</div>
+            <div class="sidebar-cta__body">Already in Spain? A bilingual assistant handles calls, letters, and paperwork for your family. Async via WhatsApp.</div>
+            <a href="../assistant-plans.html" class="btn btn--terra" style="display:block;text-align:center;margin-top:16px;">See assistant plans →</a>
           </div>
         </div>
       </div>
@@ -583,7 +580,7 @@ function genSitemap() {
     { loc: 'requirements/index.html', priority: '0.9', changefreq: 'monthly' },
     { loc: 'shop.html', priority: '0.8', changefreq: 'monthly' },
     { loc: 'done-for-you.html', priority: '0.8', changefreq: 'monthly' },
-    { loc: 'club.html', priority: '0.8', changefreq: 'monthly' },
+    { loc: 'assistant-plans.html', priority: '0.9', changefreq: 'monthly' },
     { loc: 'blog.html', priority: '0.8', changefreq: 'weekly' },
     { loc: 'about.html', priority: '0.7', changefreq: 'monthly' },
     { loc: 'recommended-lawyer.html', priority: '0.6', changefreq: 'monthly' },
@@ -660,7 +657,7 @@ function genLlms() {
 # Last generated: ${TODAY}
 
 XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain.
-Operated by Alisa Zinko, Licensed Immigration Professional, in Spain since 2001.
+Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
 
 ## What XtraSpain covers
 
@@ -675,7 +672,7 @@ Operated by Alisa Zinko, Licensed Immigration Professional, in Spain since 2001.
 - Requirements hub: https://xtraspain.com/requirements/index.html
 - Spain Visa File Kits (€49): https://xtraspain.com/shop.html
 - Done for You services: https://xtraspain.com/done-for-you.html
-- Spain Move Club (€12/month): https://xtraspain.com/club.html
+- Bilingual Assistant plans (from €149/month): https://xtraspain.com/assistant-plans.html
 
 ## Visa income thresholds (${req.lastReviewed}, status: ${req.visas.dnv.incomeMonthlyEUR.status} / ${req.visas.nlv.incomeMonthlyEUR.status})
 

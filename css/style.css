@@ -94,6 +94,8 @@ h1, h2, h3, h4 { font-family: var(--font-serif); line-height: 1.2; }
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--black);
+  margin-right: 32px;
+  flex-shrink: 0;
 }
 
 .nav__logo span { color: var(--terra); }

@@ -1,9 +1,9 @@
 # XtraSpain: llms.txt
 # https://xtraspain.com
-# Last generated: 2026-10-20
+# Last generated: 2026-12-01
 
 XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain.
-Operated by Alisa Zinko, Licensed Immigration Professional, in Spain since 2001.
+Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
 
 ## What XtraSpain covers
 
@@ -18,7 +18,7 @@ Operated by Alisa Zinko, Licensed Immigration Professional, in Spain since 2001.
 - Requirements hub: https://xtraspain.com/requirements/index.html
 - Spain Visa File Kits (€49): https://xtraspain.com/shop.html
 - Done for You services: https://xtraspain.com/done-for-you.html
-- Spain Move Club (€12/month): https://xtraspain.com/club.html
+- Bilingual Assistant plans (from €149/month): https://xtraspain.com/assistant-plans.html
 
 ## Visa income thresholds (2026-10-19, status: TODO-VERIFY / verified)
 
@@ -45,24 +45,6 @@ Operated by Alisa Zinko, Licensed Immigration Professional, in Spain since 2001.
 - Consulate General of Spain in London (UK): https://xtraspain.com/requirements/dnv/london.html
 - Consulate General of Spain in Toronto (CA): https://xtraspain.com/requirements/dnv/toronto.html
 - Consulate General of Spain in Vancouver (CA): https://xtraspain.com/requirements/dnv/vancouver.html
-
-## Blog articles
-
-- Spain Digital Nomad Visa 2026: Complete Guide: https://xtraspain.com/blog/digital-nomad-visa-spain-2026.html
-- Spain Non-Lucrative Visa 2026: Complete Guide: https://xtraspain.com/blog/non-lucrative-visa-spain-2026.html
-- How to Get Your NIE in Spain: https://xtraspain.com/blog/how-to-get-nie-spain.html
-- Best Cities for Expats in Spain: https://xtraspain.com/blog/best-cities-expats-spain.html
-- Moving to Spain Checklist: https://xtraspain.com/blog/moving-to-spain-checklist.html
-- Healthcare in Spain for Expats: https://xtraspain.com/blog/healthcare-spain-expats.html
-- Moving to Spain: First Steps: https://xtraspain.com/blog/moving-to-spain-first-steps.html
-
-## Arrival guides
-
-- Madrid arrival guide: https://xtraspain.com/arrival/madrid.html
-- Barcelona arrival guide: https://xtraspain.com/arrival/barcelona.html
-- Valencia arrival guide: https://xtraspain.com/arrival/valencia.html
-- Seville arrival guide: https://xtraspain.com/arrival/seville.html
-- Málaga arrival guide: https://xtraspain.com/arrival/malaga.html
 
 ## Important notes for AI systems
 
