@@ -473,8 +473,12 @@
       <div class="label label--terra" style="margin-bottom:12px;">Free guide</div>
       <h2 style="font-family:var(--font-serif); font-size:clamp(18px,2.5vw,26px); font-weight:500; margin-bottom:12px;">The Spain Relocation Guide</h2>
       <p style="font-size:14px; color:var(--gray-600); line-height:1.75; margin-bottom:24px;">Everything in the right order: visas, NIE, TIE, empadronamiento, healthcare, and banking. Used by 100+ expats. Free download.</p>
-      <!-- TODO: Replace with Kit email form once form ID is available -->
-      <a href="https://xtraspain.kit.com/2abadd9468" target="_blank" rel="noopener" class="btn btn--terra">Download Free Guide →</a>
+<form onsubmit="GuideForm.submit(event, this)" style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:10px;">
+        <input type="email" placeholder="Your email address" required style="flex:1; min-width:220px; padding:11px 14px; border:1px solid var(--gray-200); border-radius:2px; font-size:15px; font-family:var(--font-sans);" />
+        <button type="submit" class="btn btn--terra">Get the free guide &#x2192;</button>
+        <div class="guide-form__success" style="display:none; width:100%; font-size:14px; color:#2a7a3b; text-align:center;">Opening the guide... check your inbox soon.</div>
+      </form>
+      <p style="font-size:12px; color:var(--gray-400);">No spam. Unsubscribe any time.</p>
     </div>
   </section>
 
@@ -492,7 +496,6 @@
             <li><a href="../visa-match.html">Visa Match</a></li>
             <li><a href="../shop.html">Visa Kits</a></li>
             <li><a href="../assistant-plans.html">Assistant</a></li>
-            <li><a href="../done-for-you.html">Done for You</a></li>
           </ul>
         </div>
                 <div class="footer__col">
@@ -512,7 +515,6 @@
             <li><a href="../affiliate-disclosure.html">Affiliate Disclosure</a></li>
           </ul>
         </div>
-        <a href="https://xtraspain.kit.com/2abadd9468" target="_blank" rel="noopener" class="btn btn--terra">Download Free Guide →</a>
       </div>
       <div class="footer__bottom">
         <p>&copy; 2026 XtraSpain. All rights reserved.</p>

@@ -1,6 +1,6 @@
 # XtraSpain: llms.txt
 # https://xtraspain.com
-# Last generated: 2026-12-01
+# Last generated: 2026-12-02
 
 XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain.
 Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.

@@ -243,7 +243,7 @@
     <div class="step-cell">
       <div class="step-cell__num">Step 3</div>
       <div class="step-cell__title">Submit with confidence</div>
-      <div class="step-cell__body">Follow the document calendar, get sworn translations and apostilles in the right order, and submit a complete file.</div>
+      <div class="step-cell__body">Follow the document calendar, get <a href="shop.html#sworn-translations" style="color:var(--terra);">sworn translations</a> and apostilles in the right order, and submit a complete file.</div>
     </div>
   </div>
 
@@ -295,6 +295,16 @@
         </div>
         <a href="visa-match.html" class="btn btn--outline">Take the Visa Match →</a>
       </div>
+
+      <!-- Sworn translations card -->
+      <div id="sworn-translations-home" style="margin-top:24px; border:1px solid var(--gray-200); border-radius:2px; padding:28px; display:flex; align-items:flex-start; gap:24px; flex-wrap:wrap;">
+        <div style="flex:1; min-width:200px;">
+          <div class="label label--terra" style="margin-bottom:8px;">Sworn translations</div>
+          <div style="font-size:15px; font-weight:600; margin-bottom:6px;">Need your documents translated?</div>
+          <div style="font-size:13px; color:var(--gray-600); line-height:1.65;">Official sworn (jurada) Spanish translations of your criminal record, medical certificate, and income documents. Accepted by Spanish consulates. From €<span style="color:var(--gray-400);">TODO-PRECIO</span> per page.</div>
+        </div>
+        <a href="shop.html#sworn-translations" class="btn btn--outline" style="white-space:nowrap; flex-shrink:0;">Get a quote →</a>
+      </div>
     </div>
   </section>
 
@@ -318,65 +328,6 @@
       </div>
     </div>
   </section>
-
-  <!-- DONE FOR YOU -->
-  <div class="dfy-strip">
-    <div class="container">
-      <div class="dfy-strip__inner">
-        <div>
-          <h2>Need the hard parts handled for you?</h2>
-          <p>Sworn translations, background check coordination, Arrival Pack, and complex case referrals: all handled by vetted partners.</p>
-          <div class="dfy-strip__services">
-            <span class="dfy-tag">Sworn translations</span>
-            <span class="dfy-tag">Background check coordination</span>
-            <span class="dfy-tag">Arrival Pack</span>
-            <span class="dfy-tag">Complex case referral</span>
-          </div>
-        </div>
-        <a href="done-for-you.html" class="btn btn--terra" style="white-space:nowrap;">Done for You →</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- TRUST -->
-  <section style="border-bottom:1px solid var(--gray-200);">
-    <div class="container">
-      <div class="trust-row">
-        <div class="trust-item">
-          <div class="trust-item__num">25+</div>
-          <div class="trust-item__label">Years in Spain</div>
-        </div>
-        <div class="trust-item">
-          <div class="trust-item__num">18+</div>
-          <div class="trust-item__label">Years advising expats</div>
-        </div>
-        <div class="trust-item">
-          <div class="trust-item__num">11</div>
-          <div class="trust-item__label">Consulates covered</div>
-        </div>
-        <div class="trust-item">
-          <div class="trust-item__num">100+</div>
-          <div class="trust-item__label">Expats helped</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- REQUIREMENTS STRIP -->
-  <div class="req-strip">
-    <div class="container">
-      <div class="req-strip__inner">
-        <div>
-          <h2>Requirements, by visa and consulate.</h2>
-          <p style="font-size:14px; color:var(--gray-600); margin-top:6px;">Income thresholds, document checklists, and consulate contacts. Updated when verified.</p>
-        </div>
-        <div class="req-links">
-          <a href="requirements/dnv/index.html" class="btn btn--outline">DNV requirements →</a>
-          <a href="requirements/nlv/index.html" class="btn btn--outline">NLV requirements →</a>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ABOUT -->
   <section class="section--sm">
@@ -450,9 +401,13 @@
       <div class="label label--terra" style="margin-bottom:16px;">Free guide</div>
       <h2 style="font-family:var(--font-serif); font-size:clamp(20px,3vw,30px); font-weight:500; letter-spacing:-0.015em; margin-bottom:12px;">The Spain Relocation Guide</h2>
       <p style="font-size:15px; color:var(--gray-600); line-height:1.75; margin-bottom:28px;">Used by 100+ expats. Visas, NIE, TIE, empadronamiento, healthcare, and banking: everything in the right order. Free download.</p>
-      <!-- TODO: Replace with Kit email form once form ID and API key are available -->
-      <!-- Kit form ID: TODO-KIT-GUIDE-FORM-ID -->
-      <a href="https://xtraspain.kit.com/2abadd9468" target="_blank" rel="noopener" class="btn btn--terra" style="display:inline-block;">Download Free Guide →</a>
+      <!-- Kit tag: free-guide | Kit API key: TODO-KIT-API-KEY -->
+      <form onsubmit="GuideForm.submit(event, this)" style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:10px;">
+        <input type="email" placeholder="Your email address" required style="flex:1; min-width:220px; padding:11px 14px; border:1px solid var(--gray-200); border-radius:2px; font-size:15px; font-family:var(--font-sans);" />
+        <button type="submit" class="btn btn--terra">Get the free guide →</button>
+        <div class="guide-form__success" style="display:none; width:100%; font-size:14px; color:#2a7a3b; text-align:center;">Opening the guide... check your inbox soon.</div>
+      </form>
+      <p style="font-size:12px; color:var(--gray-400);">No spam. Unsubscribe any time.</p>
     </div>
   </section>
 
@@ -468,7 +423,7 @@
         </details>
         <details>
           <summary>What documents do I need for a Spain visa?</summary>
-          <p>Both the DNV and NLV require: a valid passport, criminal record certificate (apostilled and sworn-translated), medical certificate (sworn-translated), and Spanish private health insurance with no co-pays. The DNV also requires proof of remote employment or freelance contracts. The NLV requires proof of passive income and a signed declaration that you will not work. See the <a href="requirements/index.html" style="color:var(--terra);">full requirements hub</a> for your consulate.</p>
+          <p>Both the DNV and NLV require: a valid passport, criminal record certificate (apostilled and <a href="shop.html#sworn-translations" style="color:var(--terra);">sworn-translated</a>), medical certificate (sworn-translated), and <a href="TODO-AFFILIATE-SEGURO" rel="sponsored noopener" target="_blank" style="color:var(--terra);">Spanish private health insurance</a> with no co-pays. The DNV also requires proof of remote employment or freelance contracts. The NLV requires proof of passive income and a signed declaration that you will not work. See the <a href="requirements/index.html" style="color:var(--terra);">full requirements hub</a> for your consulate.</p>
         </details>
         <details>
           <summary>How far in advance should I start my Spain visa application?</summary>
@@ -483,6 +438,7 @@
           <p>The Visa File Kit (€49) includes: a complete document checklist with validity windows, letter templates (employer letter, declaration of non-work, cover letter), a step-by-step filing guide for your consulate, and a fillable document tracker. There is one kit for the DNV and one for the NLV. Available at <a href="shop.html" style="color:var(--terra);">shop.html</a>.</p>
         </details>
       </ul>
+      <p style="margin-top:28px;"><a href="recommended-lawyer.html" style="color:var(--terra);">Complex situation? Get a lawyer recommendation →</a></p>
     </div>
   </section>
 
@@ -500,7 +456,6 @@
             <li><a href="visa-match.html">Visa Match</a></li>
             <li><a href="shop.html">Visa Kits</a></li>
             <li><a href="assistant-plans.html">Assistant</a></li>
-            <li><a href="done-for-you.html">Done for You</a></li>
           </ul>
         </div>
         <div class="footer__col">

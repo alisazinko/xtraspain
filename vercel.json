@@ -1,6 +1,8 @@
 {
   "redirects": [
-    { "source": "/services.html", "destination": "/done-for-you.html", "permanent": true },
-    { "source": "/diy.html", "destination": "/shop.html", "permanent": true }
+    { "source": "/services.html", "destination": "/assistant-plans.html", "permanent": true },
+    { "source": "/diy.html", "destination": "/shop.html", "permanent": true },
+    { "source": "/done-for-you.html", "destination": "/assistant-plans.html", "permanent": true },
+    { "source": "/done-for-you", "destination": "/assistant-plans.html", "permanent": true }
   ]
 }

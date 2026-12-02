@@ -77,7 +77,6 @@ function footer(depth = 0) {
             <li><a href="${p}visa-match.html">Visa Match</a></li>
             <li><a href="${p}shop.html">Visa Kits</a></li>
             <li><a href="${p}assistant-plans.html">Assistant</a></li>
-            <li><a href="${p}done-for-you.html">Done for You</a></li>
           </ul>
         </div>
         <div class="footer__col">

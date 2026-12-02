@@ -319,15 +319,14 @@
         <!-- Step 6: Email gate -->
         <div class="vm-gate" id="vm-gate">
           <div class="vm-gate__heading">Your visa result is ready.</div>
-          <p class="vm-gate__sub">Enter your email to see your result and receive a copy in your inbox. We'll also send you the free Spain Relocation Guide.</p>
-          <!-- TODO: Connect to Kit form once form ID and API key are available -->
+          <p class="vm-gate__sub">Enter your email and we'll send you your personalised document calendar.</p>
           <!-- Kit tag: visa-match, custom field: visa_type -->
           <!-- Kit form ID: TODO-KIT-VISA-FORM-ID | Kit API key: TODO-KIT-API-KEY -->
           <div class="vm-gate__fields">
             <input type="text" id="vm-gate-name" placeholder="First name" aria-label="First name" />
             <input type="email" id="vm-gate-email" placeholder="Email address" aria-label="Email address" />
           </div>
-          <button class="btn btn--terra" onclick="VM.submitGate()" style="width:100%;">See my results →</button>
+          <button class="btn btn--terra" onclick="VM.submitGate()" style="width:100%;">Show my result →</button>
           <span class="vm-gate__skip" onclick="VM.skipGate()">Skip and see results without email</span>
           <p id="vm-gate-error" style="display:none; font-size:13px; color:#b44; margin-top:10px;">Please enter a valid email address.</p>
         </div>
@@ -361,19 +360,31 @@
           </div>
 
           <div class="vm-result__ctas">
-            <div class="vm-result__email-form">
-              <h3>Email me this summary</h3>
-              <p>We'll send you the visa, income check, and document checklist. No spam.</p>
-              <div class="vm-email-row">
-                <input type="email" id="vm-email" placeholder="your@email.com" aria-label="Your email address" />
-                <button class="btn btn--terra" onclick="VM.submitEmail()" style="white-space:nowrap;">Send summary →</button>
-              </div>
-              <p id="vm-email-sent" style="display:none; font-size:13px; color:#2a7a3b; margin-top:10px;">✓ Check your inbox.</p>
-            </div>
-
-            <a id="vm-cta-kit" href="shop.html" class="btn btn--terra" style="text-align:center;">Get your full Visa File Kit: €49 →</a>
+            <a id="vm-cta-kit" href="shop.html" class="btn btn--terra" style="text-align:center;">Get your Visa File Kit: €49 →</a>
             <a id="vm-cta-requirements" href="requirements/index.html" style="font-size:14px; color:var(--terra); text-align:center; display:block;">View full requirements for your visa →</a>
           </div>
+
+          <!-- Next steps -->
+          <div style="margin-top:24px; border:1px solid var(--gray-200); border-radius:2px; padding:24px;">
+            <h3 style="font-size:15px; font-weight:600; margin-bottom:16px;">Next steps you'll need</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+              <div style="border:1px solid var(--gray-200); border-radius:2px; padding:16px;">
+                <div style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--terra); margin-bottom:6px;">Health insurance</div>
+                <div style="font-size:14px; font-weight:500; margin-bottom:6px;">Spanish private health insurance</div>
+                <div style="font-size:13px; color:var(--gray-600); margin-bottom:12px; line-height:1.5;">Required for both DNV and NLV. Must have no co-pays or copayments.</div>
+                <a href="TODO-AFFILIATE-SEGURO" rel="sponsored noopener" target="_blank" style="font-size:13px; color:var(--terra);">Get a quote <span style="font-size:11px; color:var(--gray-400);">(affiliate)</span> →</a>
+              </div>
+              <div style="border:1px solid var(--gray-200); border-radius:2px; padding:16px;">
+                <div style="font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--terra); margin-bottom:6px;">Sworn translations</div>
+                <div style="font-size:14px; font-weight:500; margin-bottom:6px;">Official jurada translations</div>
+                <div style="font-size:13px; color:var(--gray-600); margin-bottom:12px; line-height:1.5;">Criminal record, medical certificate, and income documents.</div>
+                <a href="shop.html#sworn-translations" style="font-size:13px; color:var(--terra);">Get a quote →</a>
+              </div>
+            </div>
+            <p style="font-size:12px; color:var(--gray-400); margin-top:12px; line-height:1.6;">Affiliate disclosure: the health insurance link above earns XtraSpain a commission if you buy. See our <a href="affiliate-disclosure.html" style="color:var(--gray-400);">Affiliate Disclosure</a>.</p>
+          </div>
+
+          <p style="margin-top:20px; text-align:center; font-size:14px;"><a href="recommended-lawyer.html" style="color:var(--terra);">Unusual situation? Get a lawyer recommendation →</a></p>
 
           <div class="vm-disclaimer">
             <strong>General information only, not legal advice.</strong> Immigration requirements change. Always verify current requirements directly with your consulate before submitting an application. Requirements last reviewed on <span id="vm-last-reviewed"></span> by Alisa Zinko, Certified Immigration Specialist.
@@ -401,7 +412,6 @@
             <li><a href="visa-match.html">Visa Match</a></li>
             <li><a href="shop.html">Visa Kits</a></li>
             <li><a href="assistant-plans.html">Assistant</a></li>
-            <li><a href="done-for-you.html">Done for You</a></li>
           </ul>
         </div>
                 <div class="footer__col">

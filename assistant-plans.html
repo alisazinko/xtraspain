@@ -372,6 +372,21 @@
     </div>
   </section>
 
+  <!-- ARRIVAL SETUP -->
+  <section class="section" style="border-top:1px solid var(--gray-200);">
+    <div class="container" style="max-width:720px;">
+      <div class="label label--terra" style="margin-bottom:16px;">Arrival setup</div>
+      <h2 style="font-size:clamp(20px,3vw,30px); font-weight:500; letter-spacing:-0.02em; margin-bottom:12px;">Just arrived? Your first month includes arrival setup.</h2>
+      <p style="font-size:15px; color:var(--gray-600); line-height:1.75; margin-bottom:28px;">New clients in their first month can use their assistant hours for the essential post-arrival tasks. No extra charge.</p>
+      <ul style="list-style:none; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+        <li style="display:flex; gap:10px; font-size:14px; color:var(--gray-600);"><span style="color:var(--terra); font-weight:600; flex-shrink:0;">→</span>TIE appointment request</li>
+        <li style="display:flex; gap:10px; font-size:14px; color:var(--gray-600);"><span style="color:var(--terra); font-weight:600; flex-shrink:0;">→</span>Empadronamiento guidance</li>
+        <li style="display:flex; gap:10px; font-size:14px; color:var(--gray-600);"><span style="color:var(--terra); font-weight:600; flex-shrink:0;">→</span>Bank account opening walkthrough</li>
+        <li style="display:flex; gap:10px; font-size:14px; color:var(--gray-600);"><span style="color:var(--terra); font-weight:600; flex-shrink:0;">→</span>Health insurance setup (visa-compliant policy)</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- NOT INCLUDED -->
   <section class="section--sm section--gray" style="border-top:1px solid var(--gray-200); border-bottom:1px solid var(--gray-200);">
     <div class="container" style="max-width:680px;">
@@ -379,8 +394,8 @@
       <h2 style="font-size:clamp(18px,2.5vw,26px); font-weight:500; letter-spacing:-0.015em; margin-bottom:24px;">Not included in assistant plans.</h2>
       <ul class="not-included">
         <li>Legal or tax advice of any kind</li>
-        <li>Visa processing or immigration paperwork (see <a href="shop.html" style="color:var(--terra);">Visa File Kits</a> and <a href="done-for-you.html" style="color:var(--terra);">Done for You</a>)</li>
-        <li>Sworn translations (available separately via <a href="done-for-you.html" style="color:var(--terra);">Done for You</a>)</li>
+        <li>Visa processing or immigration paperwork (see <a href="shop.html" style="color:var(--terra);">Visa File Kits</a>)</li>
+        <li>Sworn translations (available separately via <a href="shop.html#sworn-translations" style="color:var(--terra);">Visa Kits shop</a>)</li>
         <li>In-person errands: queuing, attending appointments, notary visits (we can refer you to vetted local services)</li>
       </ul>
       <p style="font-size:13px; color:var(--gray-400); margin-top:20px; line-height:1.7;">If you need any of the above, we will tell you clearly and point you in the right direction.</p>
@@ -530,7 +545,6 @@
             <li><a href="visa-match.html">Visa Match</a></li>
             <li><a href="shop.html">Visa Kits</a></li>
             <li><a href="assistant-plans.html">Assistant</a></li>
-            <li><a href="done-for-you.html">Done for You</a></li>
           </ul>
         </div>
                 <div class="footer__col">
@@ -554,9 +568,13 @@
       <div class="footer__subscribe">
         <div>
           <h4>Free Spain Relocation Guide</h4>
-          <p>Used by 100+ expats. Download it free, no signup required.</p>
+          <p>Used by 100+ expats. Enter your email to get it free.</p>
         </div>
-        <a href="https://xtraspain.kit.com/2abadd9468" target="_blank" rel="noopener" class="btn btn--terra">Download Free Guide →</a>
+        <form onsubmit="GuideForm.submit(event, this)" style="display:flex; gap:8px; flex-wrap:wrap;">
+          <input type="email" placeholder="Your email" required style="flex:1; min-width:180px; padding:9px 12px; border:1px solid var(--gray-200); border-radius:2px; font-size:14px; font-family:var(--font-sans);" />
+          <button type="submit" class="btn btn--terra" style="white-space:nowrap;">Get the guide →</button>
+          <div class="guide-form__success" style="display:none; width:100%; font-size:13px; color:#2a7a3b;">Opening the guide... check your inbox soon.</div>
+        </form>
       </div>
       <div class="footer__bottom">
         <p>&copy; 2026 XtraSpain. All rights reserved.</p>
