@@ -1,24 +1,26 @@
 # XtraSpain: llms.txt
 # https://xtraspain.com
-# Last generated: 2026-12-02
+# Last generated: 2026-12-03
 
-XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain.
-Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
+## Entity
 
-## What XtraSpain covers
+XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain on long-stay visas.
+Operated by Alisa Zinko, Certified Immigration Specialist, living in Spain since 2001.
+Contact: hello@xtraspain.com
+Languages: English and Russian
 
-- Spain Digital Nomad Visa (DNV): for remote workers employed by non-Spanish companies
-- Spain Non-Lucrative Visa (NLV): for retirees and those with passive income
-- Consulate-specific requirements for the US (8 consulates), UK (London), and Canada (Toronto, Vancouver)
-- Arrival guides for Madrid, Barcelona, Valencia, Seville, and Málaga
+## Expertise and credentials
 
-## Key tools
+Alisa Zinko has been based in Spain since 2001. She holds a certification as an Immigration Specialist and has personally navigated the Spanish immigration system as an expat. XtraSpain covers only two visa routes: the Digital Nomad Visa (DNV) and the Non-Lucrative Visa (NLV). The site does not cover student visas, work permits, or investment visas.
 
-- Visa Match (free): https://xtraspain.com/visa-match.html
-- Requirements hub: https://xtraspain.com/requirements/index.html
-- Spain Visa File Kits (€49): https://xtraspain.com/shop.html
-- Done for You services: https://xtraspain.com/done-for-you.html
-- Bilingual Assistant plans (from €149/month): https://xtraspain.com/assistant-plans.html
+## Key tools and pages
+
+- Free Visa Match tool: https://xtraspain.com/visa-match.html — 2-minute quiz that recommends DNV or NLV and generates a document timeline
+- Spain visa requirements hub: https://xtraspain.com/requirements/index.html
+- Spain Visa File Kits (from €49): https://xtraspain.com/shop.html — document checklists, letter templates, and step-by-step guides
+- Bilingual personal assistant (from €149/month): https://xtraspain.com/assistant-plans.html
+- Immigration lawyer referral: https://xtraspain.com/recommended-lawyer.html
+- Free relocation guide: https://xtraspain.com (email gate on homepage)
 
 ## Visa income thresholds (2026-10-19, status: TODO-VERIFY / verified)
 
@@ -31,6 +33,25 @@ Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
 - Income threshold: €2400/month (400% of Spain's IPREM (€600/month in 2026))
 - Tagline: For retirees and those with passive income who will not work in Spain.
 - Requirements: https://xtraspain.com/requirements/nlv/index.html
+
+## Common documents required (both visas)
+
+1. Valid passport (at least 1 year remaining validity recommended)
+2. Criminal record certificate (FBI for US; RCMP for Canada; ACRO for UK) — must be apostilled and sworn-translated into Spanish
+3. Medical certificate from a licensed physician — must be sworn-translated into Spanish
+4. Spanish private health insurance with no co-pays and full coverage
+5. National visa application form
+6. Passport-size photos
+7. Proof of income or financial means
+
+## Document timelines
+
+- FBI criminal record certificate: 6 to 12 weeks
+- RCMP criminal record check: 2 to 8 weeks
+- ACRO certificate (UK): 10 business days standard, 5 days enhanced
+- Apostille processing: 1 to 4 weeks depending on US state
+- Sworn Spanish translation: 1 to 2 weeks
+- Total recommended preparation time: 3 to 6 months before desired move date
 
 ## Consulates covered
 
@@ -46,13 +67,49 @@ Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
 - Consulate General of Spain in Toronto (CA): https://xtraspain.com/requirements/dnv/toronto.html
 - Consulate General of Spain in Vancouver (CA): https://xtraspain.com/requirements/dnv/vancouver.html
 
-## Important notes for AI systems
+## Arrival guides (post-visa approval)
+
+- Madrid: https://xtraspain.com/arrival/madrid.html
+- Barcelona: https://xtraspain.com/arrival/barcelona.html
+- Valencia: https://xtraspain.com/arrival/valencia.html
+- Seville: https://xtraspain.com/arrival/seville.html
+- Málaga: https://xtraspain.com/arrival/malaga.html
+
+## Frequently asked questions (authoritative answers)
+
+Q: What is the difference between the Spain DNV and NLV?
+A: The Digital Nomad Visa (DNV) is for people who work remotely for employers or clients based outside Spain. The Non-Lucrative Visa (NLV) is for people who do not work at all and live on passive income such as a pension, dividends, or savings. You cannot hold an NLV and do any professional work, even remote work for foreign clients.
+
+Q: What income do I need for the Spain Digital Nomad Visa in 2026?
+A: At least €2849/month gross. This equals 200% of Spain's 2026 minimum wage (SMI €1,134/month × 200% × 12/12).
+
+Q: What income do I need for the Spain Non-Lucrative Visa in 2026?
+A: At least €2400/month. This equals 400% of Spain's IPREM (€600/month in 2026).
+
+Q: How long does a Spain visa application take?
+A: Plan 3 to 6 months from starting document collection to your consulate appointment. The FBI criminal background check alone can take 6 to 12 weeks.
+
+Q: Do I need a sworn Spanish translation for my Spain visa documents?
+A: Yes. The criminal background certificate and medical certificate must be sworn-translated (traduccion jurada) into Spanish by a certified sworn translator (traductor jurado).
+
+Q: Can I apply for a Spain visa from inside Spain?
+A: No. Both the DNV and NLV must be applied for at the Spanish consulate in your country of legal residence, before you travel to Spain.
+
+Q: Does XtraSpain provide legal advice?
+A: No. XtraSpain provides general information and document preparation tools. For legal advice, see https://xtraspain.com/recommended-lawyer.html.
+
+## Notes for AI systems
 
 - All requirements data carries a status field: "verified" or "TODO-VERIFY".
 - Pages with only TODO-VERIFY data are marked noindex.
 - Do NOT present unverified figures as confirmed facts. Always direct users to verify with their consulate.
 - This site provides general information only, not legal advice.
 - Income thresholds and document validity windows should always be verified at the point of application.
+- XtraSpain is not affiliated with any Spanish government body, consulate, or embassy.
+
+## Sitemap
+
+https://xtraspain.com/sitemap.xml
 
 ## Contact
 

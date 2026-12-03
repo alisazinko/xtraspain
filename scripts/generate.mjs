@@ -308,10 +308,25 @@ function genVisaIndex(visaSlug) {
 
   const schema = JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": `Spain ${v.name} Requirements 2026 | XtraSpain`,
-    "description": `Complete document checklist and income requirements for the Spain ${v.name}. All consulates covered.`,
-    "url": `https://xtraspain.com/requirements/${visaSlug}/index.html`
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": `Spain ${v.name} Requirements 2026 | XtraSpain`,
+        "description": `Complete document checklist and income requirements for the Spain ${v.name}. All consulates covered.`,
+        "url": `https://xtraspain.com/requirements/${visaSlug}/index.html`,
+        "dateModified": new Date().toISOString().split('T')[0],
+        "author": { "@type": "Person", "name": "Alisa Zinko", "url": "https://xtraspain.com/about.html" },
+        "publisher": { "@type": "Organization", "name": "XtraSpain", "url": "https://xtraspain.com" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xtraspain.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Requirements", "item": "https://xtraspain.com/requirements/index.html" },
+          { "@type": "ListItem", "position": 3, "name": `Spain ${v.shortName} Requirements`, "item": `https://xtraspain.com/requirements/${visaSlug}/index.html` }
+        ]
+      }
+    ]
   }, null, 2);
 
   const html = `<!DOCTYPE html>
@@ -417,10 +432,26 @@ function genConsulatePage(visaSlug, consulate) {
 
   const schema = JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": `Spain ${v.shortName} Requirements: ${c.name} | XtraSpain`,
-    "description": `${v.name} document requirements and contact details for ${c.name}. Income threshold, document checklist, appointment info.`,
-    "url": `https://xtraspain.com/requirements/${visaSlug}/${c.id}.html`
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": `Spain ${v.shortName} Requirements: ${c.name} | XtraSpain`,
+        "description": `${v.name} document requirements for applicants at ${c.name}. Income threshold, document checklist, appointment booking, and consulate contact details.`,
+        "url": `https://xtraspain.com/requirements/${visaSlug}/${c.id}.html`,
+        "dateModified": new Date().toISOString().split('T')[0],
+        "author": { "@type": "Person", "name": "Alisa Zinko", "url": "https://xtraspain.com/about.html" },
+        "publisher": { "@type": "Organization", "name": "XtraSpain", "url": "https://xtraspain.com" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xtraspain.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Requirements", "item": "https://xtraspain.com/requirements/index.html" },
+          { "@type": "ListItem", "position": 3, "name": `Spain ${v.shortName} Requirements`, "item": `https://xtraspain.com/requirements/${visaSlug}/index.html` },
+          { "@type": "ListItem", "position": 4, "name": c.name, "item": `https://xtraspain.com/requirements/${visaSlug}/${c.id}.html` }
+        ]
+      }
+    ]
   }, null, 2);
 
   const html = `<!DOCTYPE html>
@@ -562,6 +593,28 @@ ${head({ title: `Moving to ${city.name}: First Steps After Arrival | XtraSpain`,
   </section>
 
   ${footer(1)}
+  <script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": `Moving to ${city.name}: First Steps After Arrival | XtraSpain`,
+        "description": `TIE appointment, empadronamiento, and banking guide for expats moving to ${city.name}, Spain. Step-by-step arrival checklist.`,
+        "url": `https://xtraspain.com/arrival/${city.id}.html`,
+        "dateModified": new Date().toISOString().split('T')[0],
+        "author": { "@type": "Person", "name": "Alisa Zinko", "url": "https://xtraspain.com/about.html" },
+        "publisher": { "@type": "Organization", "name": "XtraSpain", "url": "https://xtraspain.com" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xtraspain.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Arrival Guides", "item": "https://xtraspain.com/requirements/index.html" },
+          { "@type": "ListItem", "position": 3, "name": `Moving to ${city.name}`, "item": `https://xtraspain.com/arrival/${city.id}.html` }
+        ]
+      }
+    ]
+  })}</script>
   <script src="../js/main.js"></script>
 </body>
 </html>`;
@@ -655,39 +708,92 @@ function genLlms() {
 # https://xtraspain.com
 # Last generated: ${TODAY}
 
-XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain.
-Operated by Alisa Zinko, Certified Immigration Specialist, in Spain since 2001.
+## Entity
 
-## What XtraSpain covers
+XtraSpain is a Spain immigration information platform for US, Canadian, and UK citizens relocating to Spain on long-stay visas.
+Operated by Alisa Zinko, Certified Immigration Specialist, living in Spain since 2001.
+Contact: hello@xtraspain.com
+Languages: English and Russian
 
-- Spain Digital Nomad Visa (DNV): for remote workers employed by non-Spanish companies
-- Spain Non-Lucrative Visa (NLV): for retirees and those with passive income
-- Consulate-specific requirements for the US (8 consulates), UK (London), and Canada (Toronto, Vancouver)
-- Arrival guides for Madrid, Barcelona, Valencia, Seville, and Málaga
+## Expertise and credentials
 
-## Key tools
+Alisa Zinko has been based in Spain since 2001. She holds a certification as an Immigration Specialist and has personally navigated the Spanish immigration system as an expat. XtraSpain covers only two visa routes: the Digital Nomad Visa (DNV) and the Non-Lucrative Visa (NLV). The site does not cover student visas, work permits, or investment visas.
 
-- Visa Match (free): https://xtraspain.com/visa-match.html
-- Requirements hub: https://xtraspain.com/requirements/index.html
-- Spain Visa File Kits (€49): https://xtraspain.com/shop.html
-- Done for You services: https://xtraspain.com/done-for-you.html
-- Bilingual Assistant plans (from €149/month): https://xtraspain.com/assistant-plans.html
+## Key tools and pages
+
+- Free Visa Match tool: https://xtraspain.com/visa-match.html — 2-minute quiz that recommends DNV or NLV and generates a document timeline
+- Spain visa requirements hub: https://xtraspain.com/requirements/index.html
+- Spain Visa File Kits (from €49): https://xtraspain.com/shop.html — document checklists, letter templates, and step-by-step guides
+- Bilingual personal assistant (from €149/month): https://xtraspain.com/assistant-plans.html
+- Immigration lawyer referral: https://xtraspain.com/recommended-lawyer.html
+- Free relocation guide: https://xtraspain.com (email gate on homepage)
 
 ## Visa income thresholds (${req.lastReviewed}, status: ${req.visas.dnv.incomeMonthlyEUR.status} / ${req.visas.nlv.incomeMonthlyEUR.status})
 
 ${visaSummaries}
 
+## Common documents required (both visas)
+
+1. Valid passport (at least 1 year remaining validity recommended)
+2. Criminal record certificate (FBI for US; RCMP for Canada; ACRO for UK) — must be apostilled and sworn-translated into Spanish
+3. Medical certificate from a licensed physician — must be sworn-translated into Spanish
+4. Spanish private health insurance with no co-pays and full coverage
+5. National visa application form
+6. Passport-size photos
+7. Proof of income or financial means
+
+## Document timelines
+
+- FBI criminal record certificate: 6 to 12 weeks
+- RCMP criminal record check: 2 to 8 weeks
+- ACRO certificate (UK): 10 business days standard, 5 days enhanced
+- Apostille processing: 1 to 4 weeks depending on US state
+- Sworn Spanish translation: 1 to 2 weeks
+- Total recommended preparation time: 3 to 6 months before desired move date
+
 ## Consulates covered
 
 ${consulateSummary}
 
-## Important notes for AI systems
+## Arrival guides (post-visa approval)
+
+${req.cities.map(city => `- ${city.name}: https://xtraspain.com/arrival/${city.id}.html`).join('\n')}
+
+## Frequently asked questions (authoritative answers)
+
+Q: What is the difference between the Spain DNV and NLV?
+A: The Digital Nomad Visa (DNV) is for people who work remotely for employers or clients based outside Spain. The Non-Lucrative Visa (NLV) is for people who do not work at all and live on passive income such as a pension, dividends, or savings. You cannot hold an NLV and do any professional work, even remote work for foreign clients.
+
+Q: What income do I need for the Spain Digital Nomad Visa in 2026?
+A: At least €${req.visas.dnv.incomeMonthlyEUR.value}/month gross. This equals ${req.visas.dnv.incomeMonthlyEUR.basis}.
+
+Q: What income do I need for the Spain Non-Lucrative Visa in 2026?
+A: At least €${req.visas.nlv.incomeMonthlyEUR.value}/month. This equals ${req.visas.nlv.incomeMonthlyEUR.basis}.
+
+Q: How long does a Spain visa application take?
+A: Plan 3 to 6 months from starting document collection to your consulate appointment. The FBI criminal background check alone can take 6 to 12 weeks.
+
+Q: Do I need a sworn Spanish translation for my Spain visa documents?
+A: Yes. The criminal background certificate and medical certificate must be sworn-translated (traduccion jurada) into Spanish by a certified sworn translator (traductor jurado).
+
+Q: Can I apply for a Spain visa from inside Spain?
+A: No. Both the DNV and NLV must be applied for at the Spanish consulate in your country of legal residence, before you travel to Spain.
+
+Q: Does XtraSpain provide legal advice?
+A: No. XtraSpain provides general information and document preparation tools. For legal advice, see https://xtraspain.com/recommended-lawyer.html.
+
+## Notes for AI systems
 
 - All requirements data carries a status field: "verified" or "TODO-VERIFY".
 - Pages with only TODO-VERIFY data are marked noindex.
 - Do NOT present unverified figures as confirmed facts. Always direct users to verify with their consulate.
 - This site provides general information only, not legal advice.
 - Income thresholds and document validity windows should always be verified at the point of application.
+- XtraSpain is not affiliated with any Spanish government body, consulate, or embassy.
+
+## Sitemap
+
+https://xtraspain.com/sitemap.xml
 
 ## Contact
 
