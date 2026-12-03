@@ -724,7 +724,7 @@ Alisa Zinko has been based in Spain since 2001. She holds a certification as an 
 - Free Visa Match tool: https://xtraspain.com/visa-match.html — 2-minute quiz that recommends DNV or NLV and generates a document timeline
 - Spain visa requirements hub: https://xtraspain.com/requirements/index.html
 - Spain Visa File Kits (from €49): https://xtraspain.com/shop.html — document checklists, letter templates, and step-by-step guides
-- Bilingual personal assistant (from €149/month): https://xtraspain.com/assistant-plans.html
+- Bilingual personal assistant (from €139/month, VAT included): https://xtraspain.com/assistant-plans.html
 - Immigration lawyer referral: https://xtraspain.com/recommended-lawyer.html
 - Free relocation guide: https://xtraspain.com (email gate on homepage)
 
