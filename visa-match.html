@@ -321,7 +321,7 @@
           <div class="vm-gate__heading">Your visa result is ready.</div>
           <p class="vm-gate__sub">Enter your email and we'll send you your personalised document calendar.</p>
           <!-- Kit tag: visa-match, custom field: visa_type -->
-          <!-- Kit form ID: TODO-KIT-VISA-FORM-ID | Kit API key: TODO-KIT-API-KEY -->
+          <!-- Kit API: V4 subscribers endpoint -->
           <div class="vm-gate__fields">
             <input type="text" id="vm-gate-name" placeholder="First name" aria-label="First name" />
             <input type="email" id="vm-gate-email" placeholder="Email address" aria-label="Email address" />
@@ -731,10 +731,11 @@
         document.getElementById('vm-gate-error').style.display = 'none';
         var firstName = document.getElementById('vm-gate-name').value.trim();
         var visaSlug = getVisaSlug();
-        // TODO: Subscribe to Kit with tag 'visa-match' and field visa_type
-        // POST https://api.kit.com/v4/subscribers
-        // Headers: X-Kit-Api-Key: TODO-KIT-API-KEY
-        // Body: { email_address: email, first_name: firstName, tags: ['visa-match'], custom_fields: { visa_type: visaSlug } }
+        fetch('https://api.kit.com/v4/subscribers', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-Kit-Api-Key': 'kit_a8aec958eb8abbe64ea7f725c5d40161' },
+          body: JSON.stringify({ email_address: email, first_name: firstName, tags: ['visa-match'], custom_fields: { visa_type: visaSlug } })
+        });
         if (window.xsTrack) window.xsTrack('email_gate_submit', { source: 'visa_match', visa: visaSlug });
         VM.showResult();
       },

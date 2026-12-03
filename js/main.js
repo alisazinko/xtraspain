@@ -44,10 +44,11 @@ window.GuideForm = {
     e.preventDefault();
     var email = formEl.querySelector('input[type="email"]').value.trim();
     if (!email || !email.includes('@')) return;
-    // TODO: POST to Kit API with tag "free-guide"
-    // POST https://api.kit.com/v4/subscribers
-    // Headers: X-Kit-Api-Key: TODO-KIT-API-KEY
-    // Body: { email_address: email, tags: ['free-guide'] }
+    fetch('https://api.kit.com/v4/subscribers', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Kit-Api-Key': 'kit_a8aec958eb8abbe64ea7f725c5d40161' },
+      body: JSON.stringify({ email_address: email, tags: ['free-guide'] })
+    });
     window.open('https://xtraspain.kit.com/2abadd9468', '_blank');
     formEl.querySelector('.guide-form__success').style.display = 'block';
   }
