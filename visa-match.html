@@ -731,11 +731,12 @@
         document.getElementById('vm-gate-error').style.display = 'none';
         var firstName = document.getElementById('vm-gate-name').value.trim();
         var visaSlug = getVisaSlug();
-        fetch('https://api.kit.com/v4/subscribers', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'X-Kit-Api-Key': 'kit_a8aec958eb8abbe64ea7f725c5d40161' },
-          body: JSON.stringify({ email_address: email, first_name: firstName, tags: ['visa-match'], custom_fields: { visa_type: visaSlug } })
-        });
+        var _key = 'kit_a8aec958eb8abbe64ea7f725c5d40161';
+        var _h = { 'Content-Type': 'application/json', 'X-Kit-Api-Key': _key };
+        fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: _h, body: JSON.stringify({ email_address: email, first_name: firstName || undefined }) })
+          .then(function() {
+            fetch('https://api.kit.com/v4/tags/26821898/subscribers', { method: 'POST', headers: _h, body: JSON.stringify({ email_address: email }) });
+          });
         if (window.xsTrack) window.xsTrack('email_gate_submit', { source: 'visa_match', visa: visaSlug });
         VM.showResult();
       },

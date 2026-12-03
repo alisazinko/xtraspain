@@ -44,11 +44,12 @@ window.GuideForm = {
     e.preventDefault();
     var email = formEl.querySelector('input[type="email"]').value.trim();
     if (!email || !email.includes('@')) return;
-    fetch('https://api.kit.com/v4/subscribers', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'X-Kit-Api-Key': 'kit_a8aec958eb8abbe64ea7f725c5d40161' },
-      body: JSON.stringify({ email_address: email, tags: ['free-guide'] })
-    });
+    var key = 'kit_a8aec958eb8abbe64ea7f725c5d40161';
+    var h = { 'Content-Type': 'application/json', 'X-Kit-Api-Key': key };
+    fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: h, body: JSON.stringify({ email_address: email }) })
+      .then(function() {
+        fetch('https://api.kit.com/v4/tags/26821897/subscribers', { method: 'POST', headers: h, body: JSON.stringify({ email_address: email }) });
+      });
     window.open('https://xtraspain.kit.com/2abadd9468', '_blank');
     formEl.querySelector('.guide-form__success').style.display = 'block';
   }
