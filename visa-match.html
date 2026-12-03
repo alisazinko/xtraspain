@@ -733,7 +733,7 @@
         var visaSlug = getVisaSlug();
         var _key = 'kit_a8aec958eb8abbe64ea7f725c5d40161';
         var _h = { 'Content-Type': 'application/json', 'X-Kit-Api-Key': _key };
-        fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: _h, body: JSON.stringify({ email_address: email, first_name: firstName || undefined }) })
+        fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: _h, body: JSON.stringify({ email_address: email, first_name: firstName || undefined, state: 'active' }) })
           .then(function() {
             fetch('https://api.kit.com/v4/tags/26821898/subscribers', { method: 'POST', headers: _h, body: JSON.stringify({ email_address: email }) });
           });

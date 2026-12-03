@@ -46,7 +46,7 @@ window.GuideForm = {
     if (!email || !email.includes('@')) return;
     var key = 'kit_a8aec958eb8abbe64ea7f725c5d40161';
     var h = { 'Content-Type': 'application/json', 'X-Kit-Api-Key': key };
-    fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: h, body: JSON.stringify({ email_address: email }) })
+    fetch('https://api.kit.com/v4/subscribers', { method: 'POST', headers: h, body: JSON.stringify({ email_address: email, state: 'active' }) })
       .then(function() {
         fetch('https://api.kit.com/v4/tags/26821897/subscribers', { method: 'POST', headers: h, body: JSON.stringify({ email_address: email }) });
       });
